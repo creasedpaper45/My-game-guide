@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Reviews & Walkthroughs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            padding: 0.5em;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .review, .walkthrough {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #333;
+        }
+        .game-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        .walkthrough ul {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Game Reviews & Walkthroughs</h1>
+        <p>Your go-to place for the latest game reviews and detailed walkthroughs!</p>
+    </header>
+    <nav>
+        <a href="#reviews">Reviews</a>
+        <a href="#walkthroughs">Walkthroughs</a>
+        <a href="#categories">Categories</a>
+    </nav>
+    <div class="container">
+        <section id="reviews" class="review">
+            <h2>Featured Game Review: Adventure Quest X</h2>
+            <img src="game-image.jpg" alt="Adventure Quest X" class="game-image">
+            <p>Adventure Quest X is an epic RPG that takes you through mystical worlds. In this review, we dive into the storyline, gameplay mechanics, and why it's a must-play!</p>
+            <a href="#">Read More</a>
+        </section>
+        <section id="walkthroughs" class="walkthrough">
+            <h2>Walkthrough: Level 1 - The Forest of Beginnings</h2>
+            <ol>
+                <li>Start by following the path north until you reach the river.</li>
+                <li>Collect the wooden staff hidden near the old oak tree.</li>
+                <li>Defeat the shadow wolves guarding the bridge and cross safely.</li>
+            </ol>
+            <a href="#">Full Walkthrough</a>
+        </section>
+        <section id="categories">
+            <h2>Browse by Category</h2>
+            <ul>
+                <li><a href="#">Action Games</a></li>
+                <li><a href="#">RPGs</a></li>
+                <li><a href="#">Adventure Games</a></li>
+                <li><a href="#">Strategy Games</a></li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
